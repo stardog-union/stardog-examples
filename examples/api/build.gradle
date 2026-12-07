@@ -4,7 +4,6 @@ dependencies {
 	// server core modules
 	implementation platform("com.complexible.stardog:server:${stardogVersion}")
 	implementation "com.complexible.stardog.protocols.http:stardog-protocols-http-server:${stardogVersion}"
-	implementation "com.complexible.stardog.cache:stardog-cache-core:${stardogVersion}"
 	implementation "com.complexible.stardog.graphql.http:stardog-graphql-protocols-http-server:${stardogVersion}"
 	implementation "com.complexible.stardog.icv.http:stardog-icv-protocols-http-server:${stardogVersion}"
 	implementation "com.complexible.stardog.reasoning.http:stardog-reasoning-protocols-http-server:${stardogVersion}"
